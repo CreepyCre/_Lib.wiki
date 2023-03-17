@@ -12,7 +12,7 @@ Global.API.ModApi.some_method()
 ```
 
 ## Methods
-| $\mathrm{\color{#AAAAAA}{void}}$ | [ $\mathrm{\color{#DCDCAA}{register}}$ ](#register) $\mathrm{\color{yellow}{(}}$ $\mathrm{\color{#4EC9B0}{String}}$ $\mathrm{\color{#9CDCFE}{api\textunderscore id}}$, $\mathrm{\color{#4EC9B0}{Object}}$ $\mathrm{\color{#9CDCFE}{api}}$ $\mathrm{\color{yellow}{)}}$ |
+| $\mathrm{\color{#AAAAAA}{void}}$ | [&ZeroWidthSpace; $\mathrm{\color{#DCDCAA}{register}}$ ](#register) $\mathrm{\color{yellow}{(}}$ $\mathrm{\color{#4EC9B0}{String}}$ $\mathrm{\color{#9CDCFE}{api\textunderscore id}}$, $\mathrm{\color{#4EC9B0}{Object}}$ $\mathrm{\color{#9CDCFE}{api}}$ $\mathrm{\color{yellow}{)}}$ |
 | --- | --- |
 
 ## Signals
