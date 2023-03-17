@@ -12,18 +12,18 @@ Global.API.ModApi.some_method()
 ```
 
 ## Methods
-| $\text{\color{AAAAAA}{void}}$ | [$\text{\color{DCDCAA}{register}}$](#register) $\text{\color{yellow}{(}}$ $\text{\color{4EC9B0}{String}}$ $\text{\color{9CDCFE}{api\_id}}$, $\text{\color{4EC9B0}{Object}}$ $\text{\color{9CDCFE}{api}}$ $\text{\color{yellow}{)}}$ |
+| $\text{\color{#AAAAAA}{void}}$ | [$\text{\color{#DCDCAA}{register}}$](#register) $\text{\color{yellow}{(}}$ $\text{\color{#4EC9B0}{String}}$ $\text{\color{#9CDCFE}{api_id}}$, $\text{\color{#4EC9B0}{Object}}$ $\text{\color{#9CDCFE}{api}}$ $\text{\color{yellow}{)}}$ |
 | --- | --- |
 
 ## Signals
 
 
-$\text{\color{DCDCAA}{\_api\_registered}}$
+$\text{\color{#DCDCAA}{_api_registered}}$
 $\text{\color{yellow}{(}}$
-$\text{\color{4EC9B0}{String}}$
-$\text{\color{9CDCFE}{api\_id}}$,
-$\text{\color{4EC9B0}{Object}}$
-$\text{\color{9CDCFE}{api}}$
+$\text{\color{#4EC9B0}{String}}$
+$\text{\color{#9CDCFE}{api_id}}$,
+$\text{\color{#4EC9B0}{Object}}$
+$\text{\color{#9CDCFE}{api}}$
 $\text{\color{yellow}{)}}$
 
 - Emitted when an API is registered.
@@ -31,14 +31,14 @@ $\text{\color{yellow}{)}}$
 ## Method Descriptions
 
 <a name="register"></a>
-$\text{\color{AAAAAA}{void}}$
-$\text{\color{DCDCAA}{register}}$
+$\text{\color{#AAAAAA}{void}}$
+$\text{\color{#DCDCAA}{register}}$
 $\text{\color{yellow}{(}}$
-$\text{\color{4EC9B0}{String}}$
-$\text{\color{9CDCFE}{api\_id}}$,
-$\text{\color{4EC9B0}{Object}}$
-$\text{\color{9CDCFE}{api}}$
+$\text{\color{#4EC9B0}{String}}$
+$\text{\color{#9CDCFE}{api_id}}$,
+$\text{\color{#4EC9B0}{Object}}$
+$\text{\color{#9CDCFE}{api}}$
 $\text{\color{yellow}{)}}$
 
-- Registers an API under the name $\text{\color{9CDCFE}{api\_id}}$.
+- Registers an API under the name $\text{\color{9CDCFE}{api_id}}$.
 
