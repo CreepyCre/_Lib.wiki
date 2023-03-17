@@ -1,5 +1,3 @@
-<link rel="stylesheet" href="wiki.css">
-
 A Registry for all _Lib APIs.
 
 ## Description
@@ -14,23 +12,33 @@ Global.API.ModApi.some_method()
 ```
 
 ## Methods
-| <span class="void">void</span> | [<span class="method">register</span>](#register) <span class="bracket">(</span> <span class="type">String</span> <span class="param">api_id</span>, <span class="type">Object</span> <span class="param">api</span> <span class="bracket">)</span>|
+| $\text{\color{AAAAAA}{void}}$ | [$\text{\color{DCDCAA}{register}}$](#register) $\text{\color{yellow}{(}}$ $\text{\color{4EC9B0}{String}}$ $\text{\color{9CDCFE}{api\_id}}$, $\text{\color{4EC9B0}{Object}}$ $\text{\color{9CDCFE}{api}}$ $\text{\color{yellow}{)}}$ |
 | --- | --- |
 
 ## Signals
-**<span class="method">_api_registered</span> <span class="bracket">(</span> <span class="type">String</span> <span class="param">api_id</span>, <span class="type">Object</span> <span class="param">api</span> <span class="bracket">)</span>**
 
-&ZeroWidthSpace;
-<span class="indent">
-Emitted when an API is registered.
-</span>
+
+$\text{\color{DCDCAA}{\_api\_registered}}$
+$\text{\color{yellow}{(}}$
+$\text{\color{4EC9B0}{String}}$
+$\text{\color{9CDCFE}{api\_id}}$,
+$\text{\color{4EC9B0}{Object}}$
+$\text{\color{9CDCFE}{api}}$
+$\text{\color{yellow}{)}}$
+
+- Emitted when an API is registered.
 
 ## Method Descriptions
-<a name="register">
-<span class="void">void</span> <span class="method">register</span> <span class="bracket">(</span> <span class="type">String</span> <span class="param">api_id</span>, <span class="type">Object</span> <span class="param">api</span> <span class="bracket">)</span>
-</a>
 
-&ZeroWidthSpace;
-<span class="indent">
-Registers an API under the name <span class="param">api_id</span>.
-</span>
+<a name="register"></a>
+$\text{\color{AAAAAA}{void}}$
+$\text{\color{DCDCAA}{register}}$
+$\text{\color{yellow}{(}}$
+$\text{\color{4EC9B0}{String}}$
+$\text{\color{9CDCFE}{api\_id}}$,
+$\text{\color{4EC9B0}{Object}}$
+$\text{\color{9CDCFE}{api}}$
+$\text{\color{yellow}{)}}$
+
+- Registers an API under the name $\text{\color{9CDCFE}{api\_id}}$.
+
