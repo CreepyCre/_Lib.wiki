@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="wiki.css">
+
 A Registry for all _Lib APIs.
 
 ## Description
@@ -12,7 +14,7 @@ Global.API.ModApi.some_method()
 ```
 
 ## Methods
-| <span style="color:grey">void</span> | [<span class="method">register</span>](#register) <span class="bracket">(</span> <span class="type">String</span> <span class="param">api_id</span>, <span class="type">Object</span> <span class="param">api</span> <span class="bracket">)</span>|
+| <span class="void">void</span> | [<span class="method">register</span>](#register) <span class="bracket">(</span> <span class="type">String</span> <span class="param">api_id</span>, <span class="type">Object</span> <span class="param">api</span> <span class="bracket">)</span>|
 | --- | --- |
 
 ## Signals
