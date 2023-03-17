@@ -12,33 +12,33 @@ Global.API.ModApi.some_method()
 ```
 
 ## Methods
-| $\text{\color{#AAAAAA}{void}}$ | [$\text{\color{#DCDCAA}{register}}$](#register) $\text{\color{yellow}{(}}$ $\text{\color{#4EC9B0}{String}}$ $\text{\color{#9CDCFE}{api\textunderscore id}}$, $\text{\color{#4EC9B0}{Object}}$ $\text{\color{#9CDCFE}{api}}$ $\text{\color{yellow}{)}}$ |
+| $\mathrm{\color{#AAAAAA}{void}}$ | [$\mathrm{\color{#DCDCAA}{register}}$](#register) $\mathrm{\color{yellow}{(}}$ $\mathrm{\color{#4EC9B0}{String}}$ $\mathrm{\color{#9CDCFE}{api\textunderscore id}}$, $\mathrm{\color{#4EC9B0}{Object}}$ $\mathrm{\color{#9CDCFE}{api}}$ $\mathrm{\color{yellow}{)}}$ |
 | --- | --- |
 
 ## Signals
 
 
-$\text{\color{#DCDCAA}{\textunderscore api\textunderscore registered}}$
-$\text{\color{yellow}{(}}$
-$\text{\color{#4EC9B0}{String}}$
-$\text{\color{#9CDCFE}{api\textunderscore id}}$,
-$\text{\color{#4EC9B0}{Object}}$
-$\text{\color{#9CDCFE}{api}}$
-$\text{\color{yellow}{)}}$
+$\mathrm{\color{#DCDCAA}{\textunderscore api\textunderscore registered}}$
+$\mathrm{\color{yellow}{(}}$
+$\mathrm{\color{#4EC9B0}{String}}$
+$\mathrm{\color{#9CDCFE}{api\textunderscore id}}$,
+$\mathrm{\color{#4EC9B0}{Object}}$
+$\mathrm{\color{#9CDCFE}{api}}$
+$\mathrm{\color{yellow}{)}}$
 
 - Emitted when an API is registered.
 
 ## Method Descriptions
 
 <a name="register"></a>
-$\text{\color{#AAAAAA}{void}}$
-$\text{\color{#DCDCAA}{register}}$
-$\text{\color{yellow}{(}}$
-$\text{\color{#4EC9B0}{String}}$
-$\text{\color{#9CDCFE}{api\textunderscore id}}$,
-$\text{\color{#4EC9B0}{Object}}$
-$\text{\color{#9CDCFE}{api}}$
-$\text{\color{yellow}{)}}$
+$\mathrm{\color{#AAAAAA}{void}}$
+$\mathrm{\color{#DCDCAA}{register}}$
+$\mathrm{\color{yellow}{(}}$
+$\mathrm{\color{#4EC9B0}{String}}$
+$\mathrm{\color{#9CDCFE}{api\textunderscore id}}$,
+$\mathrm{\color{#4EC9B0}{Object}}$
+$\mathrm{\color{#9CDCFE}{api}}$
+$\mathrm{\color{yellow}{)}}$
 
-- Registers an API under the name $\text{\color{9CDCFE}{api\textunderscore id}}$.
+- Registers an API under the name $\mathrm{\color{9CDCFE}{api\textunderscore id}}$.
 
