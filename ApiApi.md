@@ -1,25 +1,20 @@
 <link rel="stylesheet" href="wiki.css">
 <style>
 .method {
-    color: #DCDCAA;
+    color: #DCDCAA
 }
-
 .bracket {
     color: yellow;
 }
-
 .type {
     color: #4EC9B0;
 }
-
 .param {
     color: #9CDCFE;
 }
-
 .void {
     color: gray;
 }
-
 .indent {
     margin-left: 50px;
     display: inline-block;
